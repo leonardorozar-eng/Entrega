@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linguagens de Programação</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #e0eafc, #cfdef3);
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .language {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            transition: transform 0.3s;
+        }
+        .language:hover {
+            transform: scale(1.02);
+        }
+        .language img {
+            width: 50px;
+            vertical-align: middle;
+            margin-right: 10px;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        #themeToggle {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Linguagens de Programação</h1>
+        <div class="language" id="javascript">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Unofficial_JavaScript_logo_2.svg" alt="JavaScript Logo">
+            <h2>JavaScript</h2>
+            <p>Origem: Criada em 1995 por Brendan Eich. Características: Linguagem interpretada, usada principalmente para interatividade em páginas web. Paradigma: Orientada a objetos e funcional.</p>
+            <pre>console.log("Olá, Mundo");</pre>
+        </div>
+        <div class="language" id="python">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Python Logo">
+            <h2>Python</h2>
+            <p>Origem: Criada em 1991 por Guido van Rossum. Características: Linguagem de alto nível, fácil de aprender, usada em IA e desenvolvimento web. Paradigma: Multiparadigma.</p>
+            <pre>print("Olá, Mundo")</pre>
+        </div>
+        <div class="language" id="csharp">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Csharp_Logo.png" alt="C# Logo">
+            <h2>C#</h2>
+            <p>Origem: Lançada em 2000 pela Microsoft. Características: Orientada a objetos, usada em jogos e aplicações desktop. Paradigma: Orientada a objetos.</p>
+            <pre>Console.WriteLine("Olá, Mundo");</pre>
+        </div>
+        <div class="language" id="java">
+            <img src="https://upload.wikimedia.org/wikipedia/en/3/30/Java_programming_language_logo.svg" alt="Java Logo">
+            <h2>Java</h2>
+            <p>Origem: Criada em 1995 pela Sun Microsystems. Características: Plataforma independente, usada em aplicações empresariais. Paradigma: Orientada a objetos.</p>
+            <pre>System.out.println("Olá, Mundo");</pre>
+        </div>
+        <div class="language" id="cpp">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg" alt="C++ Logo">
+            <h2>C++</h2>
+            <p>Origem: Desenvolvida em 1985 por Bjarne Stroustrup. Características: Alto desempenho, usada em jogos e sistemas. Paradigma: Multiparadigma.</p>
+            <pre>#include <iostream>
+int main() { std::cout << "Olá, Mundo" << std::endl; return 0; }</pre>
+        </div>
+        <div class="language" id="assembly">
+            <img src="https://i.pinimg.com/736x/25/a8/5d/25a85d9e5057430d82273a3c75e73014.jpg" alt="Assembly Logo">
+            <h2>Assembly</h2>
+            <p>Origem: Décadas de 1940-50, linguagem de baixo nível. Características: Controle direto do hardware, usada em sistemas embarcados. Paradigma: Imperativa.</p>
+            <pre>section .data
+    msg db 'Olá, Mundo', 0xA
+    len equ $ - msg
+section .text
+    global _start
+_start:
+    mov eax, 4
+    mov ebx, 1
+    mov ecx, msg
+    mov edx, len
+    int 0x80
+    mov eax, 1
+    xor ebx, ebx
+    int 0x80</pre>
+        </div>
+        <button id="themeToggle" onclick="toggleTheme()">Mudar Tema</button>
+    </div>
+
+    <script>
+        function toggleTheme() {
+            const body = document.body;
+            if (body.style.background.includes('e0eafc')) {
+                body.style.background = 'linear-gradient(135deg, #333, #666)';
+                body.style.color = '#fff';
+            } else {
+                body.style.background = 'linear-gradient(135deg, #e0eafc, #cfdef3)';
+                body.style.color = '#333';
+            }
+        }
+    </script>
+</body>
+</html>
